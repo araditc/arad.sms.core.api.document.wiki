@@ -1,4 +1,4 @@
-# Arad SMS Hub API Documentation
+# Arad SMS API Documentation
 
 Welcome to the **Arad SMS API** (Arad ITC) documentation repository. Our platform is one of the most powerful SMS solutions in Iran, processing over **300 million messages daily**, which accounts for **60% of the entire country's SMS traffic**. Arad SMS Hub is trusted by major corporations and institutions such as **Asiatech**, **ArianTel**, **Jiring**, and leading banks like **Bank Mellat**, **Bank Sepah**, **Bank Melli**, **Bank Saderat** and etc.
 

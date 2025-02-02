@@ -1,6 +1,6 @@
 # Arad SMS API Documentation
 
-Welcome to the **Arad SMS API** (**Arad ITC**) documentation. This guide is designed to help you integrate with our powerful SMS platform, which handles over **250 million messages daily**, covering **65% of Iran's SMS traffic**. Trusted by major organizations like **Asiatech**, **ArianTel**, **Jiring**, and leading banks such as **Bank Mellat**, **Bank Sepah**, **Bank Melli**, **Bank Saderat** and etc.
+Welcome to the **Arad SMS API** (**Arad ITC**) documentation. This guide is designed to help you integrate with our powerful SMS platform, which handles over **300 million messages daily**, covering **60% of Iran's SMS traffic**. Trusted by major organizations like **Asiatech**, **ArianTel**, **Jiring**, and leading banks such as **Bank Mellat**, **Bank Sepah**, **Bank Melli**, **Bank Saderat** and etc.
 
 ---
 

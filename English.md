@@ -49,7 +49,7 @@ The Arad SMS Hub API supports three methods of authentication:
 
    **Request:**
    ```http
-   POST https://baseAddress/connect/token
+   POST https://api.aradvas.ir/connect/token
    Content-Type: application/x-www-form-urlencoded
 
    Body:
@@ -84,7 +84,7 @@ Send single or multiple SMS messages using the following endpoint:
 
 **Endpoint:**
 ```http
-POST https://baseAddress/api/{apiversion}/message/send
+POST https://api.aradvas.ir/api/{apiversion}/message/send
 ```
 
 **Headers:**
@@ -134,7 +134,7 @@ Send bulk messages to multiple recipients with a single request.
 
 **Endpoint:**
 ```http
-POST https://baseAddress/api/{apiversion}/message/bulk
+POST https://api.aradvas.ir/api/{apiversion}/message/bulk
 ```
 
 **Headers:**
@@ -180,7 +180,7 @@ Retrieve incoming messages (MO - Mobile Originated) from your account.
 
 **Endpoint:**
 ```http
-GET https://baseAddress/api/{apiversion}/message/getmo
+GET https://api.aradvas.ir/api/{apiversion}/message/getmo
 ```
 
 **Headers:**
@@ -232,7 +232,7 @@ Retrieve the status of sent messages using delivery reports.
 
 **Endpoint:**
 ```http
-GET https://baseAddress/api/{apiversion}/message/dlr
+GET https://api.aradvas.ir/api/{apiversion}/message/dlr
 ```
 
 **Headers:**
@@ -333,7 +333,7 @@ Here are some example requests to help you get started with the **Arad SMS Hub A
 
 ### 1. **Send Single SMS**
 ```http
-POST https://baseAddress/api/{apiversion}/message/send
+POST https://api.aradvas.ir/api/{apiversion}/message/send
 Authorization: Bearer YOUR_ACCESS_TOKEN
 Content-Type: application/json
 
@@ -349,7 +349,7 @@ Body:
 
 ### 2. **Send Bulk SMS**
 ```http
-POST https://baseAddress/api/{apiversion}/message/bulk
+POST https://api.aradvas.ir/api/{apiversion}/message/bulk
 Authorization: Bearer YOUR_ACCESS_TOKEN
 Content-Type: application/json
 
@@ -363,7 +363,7 @@ Body:
 
 ### 3. **Send P2P Bulk SMS**
 ```http
-POST https://baseAddress/api/{apiversion}/message/P2PBulk
+POST https://api.aradvas.ir/api/{apiversion}/message/P2PBulk
 Authorization: Bearer YOUR_ACCESS_TOKEN
 Content-Type: application/json
 
@@ -385,13 +385,13 @@ Body:
 
 ### 4. **Retrieve Incoming Messages (MO)**
 ```http
-GET https://baseAddress/api/{apiversion}/message/getmo
+GET https://api.aradvas.ir/api/{apiversion}/message/getmo
 Authorization: Bearer YOUR_ACCESS_TOKEN
 ```
 
 ### 5. **Retrieve Delivery Reports**
 ```http
-GET https://baseAddress/api/{apiversion}/message/dlr?messageId=624ed1bbcd0efb1ef148e0a0
+GET https://api.aradvas.ir/api/{apiversion}/message/dlr?messageId=624ed1bbcd0efb1ef148e0a0
 Authorization: Bearer YOUR_ACCESS_TOKEN
 ```
 

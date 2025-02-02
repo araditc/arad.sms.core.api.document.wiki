@@ -10,8 +10,12 @@ Welcome to the **Arad SMS API** (**Arad ITC**) documentation. This guide is desi
 3. [API Endpoints](#api-endpoints)
     - [Sending SMS](#sending-sms)
     - [Bulk and P2P Messaging](#bulk-and-p2p-messaging)
+    - [Send SMS via GET](#send-sms-via-get)
     - [Receiving Messages](#receiving-messages)
     - [Delivery Reports](#delivery-reports)
+    - [User Information](#user-information)
+    - [Pattern-Based Messaging](#pattern-based-messaging)
+    - [Utility Methods (Ping and IP Check)](#utility-methods-ping-and-ip-check)
 4. [Error Codes](#error-codes)
 5. [Sample Requests](#sample-requests)
 6. [Contact & Support](#contact--support)
@@ -175,6 +179,42 @@ Content-Type: application/json
 }
 ```
 
+## Send SMS via GET
+To send a single SMS using the GET method, you can send requests to the following endpoint.
+
+**Endpoint:**
+```http
+GET https://baseAddress/api/{apiversion}/message/send
+```
+
+**Required Parameters:**
+| Parameter             | Type    | Description                                         |
+|-----------------------|---------|-----------------------------------------------------|
+| `SourceAddress`       | string  | Sender's number                                     |
+| `DestinationAddress`  | string  | Recipient's number (comma-separated for multiple)   |
+| `MessageText`         | string  | Content of the SMS                                  |
+| `port`                | int     | Port (optional)                                     |
+| `referenceNumberType` | string  | Reference number type (8bit or 16bit)               |
+
+**Sample Request:**
+```http
+https://baseAddress/api/message/send?SourceAddress=989000xxxx&DestinationAddress=98912xxxxxxx&MessageText=test&port=5000&referenceNumberType=16bit
+```
+
+**Sample Response:**
+```json
+{
+    "message": "Successfully done.",
+    "succeeded": true,
+    "data": [
+        "62e760d2393e38af65bb9e4e"
+    ],
+    "resultCode": 100
+}
+```
+
+---
+
 ### Receiving Messages
 Retrieve incoming messages (MO - Mobile Originated) from your account.
 
@@ -279,7 +319,89 @@ Authorization: Bearer {your access token} | Basic | ApiKey
   "resultCode": 109
 }
 ```
+---
 
+## User Information
+To retrieve user information including credit, dedicated numbers, and sending limits, use the following method:
+
+**Endpoint:**
+```http
+GET https://baseAddress/api/user/userinfo
+```
+
+**Sample Response:**
+```json
+{
+    "message": "Successfully done.",
+    "succeeded": true,
+    "data": {
+        "userName": "username",
+        "firstName": "name",
+        "lastName": "family",
+        "credit": 5000.0,
+        "mps": 1000,
+        "senderIds": [
+            "989000xxxx",
+            "9890001xxx"
+        ]
+    },
+    "resultCode": 100
+}
+```
+
+---
+
+## Pattern-Based Messaging
+To use pattern-based messaging, you must first define and approve a **Pattern** in the dashboard. Then you can use the following method:
+
+**Endpoint:**
+```http
+POST https://baseAddress/api/PatternMessage/send
+```
+
+**Required Parameters:**
+| Parameter             | Type            | Description                                      |
+|-----------------------|-----------------|--------------------------------------------------|
+| `Destinations`        | Array<string>   | List of recipient numbers                        |
+| `Parameters`          | Array<string>   | Parameters to replace in the pattern             |
+| `PatternId`           | string          | Pattern ID from the dashboard                    |
+
+**Sample Request:**
+```json
+{
+    "Destinations": ["9891xxxxxxx"],
+    "Parameters": ["Mr.", "Saeed Saeedi", "Mellat"],
+    "PatternId": "12345-pattern-id"
+}
+```
+
+**Sample Response:**
+```json
+{
+    "message": "Successfully done.",
+    "succeeded": true,
+    "data": ["624ed1bbcd0efb1ef148e0a0"],
+    "resultCode": 100
+}
+```
+
+---
+
+## Utility Methods (Ping and IP Check)
+
+### IP Check
+To check the user's IP, use the following method:
+```http
+GET https://baseAddress/api/Tools/CheckIp
+```
+**Response:** Returns the user's IP address.
+
+### Ping Method
+To check the server's health, use the following method:
+```http
+GET https://baseAddress/api/Tools/Ping
+```
+**Response:** Returns `PONG`.
 ---
 
 ## Error Codes

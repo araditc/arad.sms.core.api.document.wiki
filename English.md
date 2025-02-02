@@ -17,8 +17,10 @@ Welcome to the **Arad SMS API** (**Arad ITC**) documentation. This guide is desi
     - [Pattern-Based Messaging](#pattern-based-messaging)
     - [Utility Methods (Ping and IP Check)](#utility-methods-ping-and-ip-check)
 4. [Error Codes](#error-codes)
-5. [Sample Requests](#sample-requests)
-6. [Contact & Support](#contact--support)
+5. [API Return Codes](#api-return-codes)
+6. [Delivery Status Codes](#delivery-status-codes)
+7. [Sample Requests](#sample-requests)
+8. [Contact & Support](#contact--support)
 
 ---
 
@@ -446,6 +448,65 @@ Here are the specific error codes for **Arad SMS API**:
 | **-32**  | Content Filter                  | Message content is filtered                     |
 | **-33**  | Invalid Character               | Message contains invalid characters             |
 | **-34**  | SMS Wallet Not Enough Credit    | Insufficient SMS wallet credit                  |
+
+---
+
+### Delivery Status Codes
+These codes represent the delivery status of your messages.
+
+| **Code** | **Status**                | **Description**                                        |
+|----------|---------------------------|--------------------------------------------------------|
+| **1**    | Delivered                 | Message successfully delivered to the recipient's phone.|
+| **2**    | UnDelivered               | Message was not delivered to the recipient.            |
+| **3**    | Accepted                  | Message received by the service provider, pending send.|
+| **5**    | Rejected                  | Message rejected by the service provider.              |
+| **7**    | ErrorInSending            | An error occurred during message sending.              |
+| **8**    | WaitingForSend            | Message is waiting to be sent.                         |
+| **9**    | Sent                      | Message has been sent.                                 |
+| **10**   | NotSent                   | Message was not sent.                                  |
+| **11**   | Expired                   | Message expired before delivery.                       |
+| **14**   | BlackList                 | Recipient number is blacklisted.                       |
+| **15**   | SmsIsFilter               | Message content was filtered.                          |
+| **16**   | Deleted                   | Message has been deleted.                              |
+| **29**   | Stored                    | Message has been stored.                               |
+| **32**   | Unknown                   | Delivery status is unknown.                            |
+| **33**   | Enroute                   | Message is en route; final status not determined.      |
+| **34**   | Undeliverable             | Message is undeliverable.                              |
+| **36**   | UnreachableNetwork        | The recipient's network is unreachable.                |
+
+---
+
+### API Return Codes
+These codes indicate the API's response to your requests.
+
+| **Code**  | **Status**                         | **Description**                                        |
+|-----------|-----------------------------------|--------------------------------------------------------|
+| **100**   | Succeeded                         | The request was successfully processed.                |
+| **101**   | Database Error                    | An error occurred in the database.                     |
+| **102**   | Repository Error                  | An error occurred in the repository layer.             |
+| **103**   | Model Error                       | There is an error in the data model.                   |
+| **104**   | API Connection Attempt Failure    | Failed to connect to the API.                          |
+| **105**   | Service Un-Available              | The service is currently unavailable.                  |
+| **106**   | Confirm Email Failed              | Email confirmation failed.                             |
+| **107**   | User Not Found                    | The user was not found.                                |
+| **108**   | Duplicate Error                   | The item already exists.                               |
+| **109**   | Not Found                         | The requested item was not found.                      |
+| **110**   | Unable To Create Result Api Error | Unable to create API response.                         |
+| **111**   | Auto Mapper Error                 | An error occurred during object mapping.               |
+| **112**   | General Failure                   | A general failure occurred.                            |
+| **113**   | Web Service Error                 | An error occurred in a third-party web service.        |
+| **114**   | Error Getting Token from Idp      | Failed to retrieve token from identity provider (IdP). |
+| **115**   | Error Retrieving Data from AppSettings | Failed to retrieve data from application settings.  |
+| **116**   | Header Error                      | The request headers were not correctly configured.     |
+| **117**   | Bad Request Error                 | There was an issue with the request body.              |
+| **118**   | Rate Limit Exceed Response        | The user exceeded the allowed sending rate.            |
+| **119**   | User Tariff Null                  | No tariff is assigned to the user.                     |
+| **120**   | Limit On Daily Submissions        | The user has reached the daily sending limit.          |
+| **121**   | Limit On Monthly Submissions      | The user has reached the monthly sending limit.        |
+| **122**   | Send To Whitelist Only            | Sending is restricted to the whitelist only.           |
+| **123**   | Enter Whitelist Template          | Whitelist template name is required.                   |
+| **124**   | Enter Whitelist Message Text      | Whitelist message text is required.                    |
+| **125**   | Whitelist Template Not Found      | The specified whitelist template was not found.        |
 
 ---
 

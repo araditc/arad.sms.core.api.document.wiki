@@ -1,6 +1,6 @@
-# Arad SMS Hub API Documentation
+# Arad SMS API Documentation
 
-Welcome to the **Arad SMS Hub API** documentation. This guide is designed to help you integrate with our powerful SMS platform, which handles over **250 million messages daily**, covering **65% of Iran's SMS traffic**. Trusted by major organizations like **Asiatech**, **ArianTel**, **Jiring**, and leading banks such as **Bank Mellat**, **Bank Sepah**, **Bank Melli**, **Bank Saderat** and etc.
+Welcome to the **Arad SMS API** (**Arad ITC**) documentation. This guide is designed to help you integrate with our powerful SMS platform, which handles over **250 million messages daily**, covering **65% of Iran's SMS traffic**. Trusted by major organizations like **Asiatech**, **ArianTel**, **Jiring**, and leading banks such as **Bank Mellat**, **Bank Sepah**, **Bank Melli**, **Bank Saderat** and etc.
 
 ---
 
@@ -403,10 +403,13 @@ For further assistance or inquiries, please contact our support team:
 
 **Phone:**
 - +98 31 91083200
-- +98 31 91083100 (Ext: 107)
+- +98 31 91083100
 
 **Email:**
 - info@arad-itc.org
+
+**Web:**
+- www.arad-itc.com
 
 Our support team is available during business hours to assist with any technical issues or questions related to the API.
 

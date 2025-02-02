@@ -448,6 +448,15 @@ Here are the specific error codes for **Arad SMS API**:
 | **-32**  | Content Filter                  | Message content is filtered                     |
 | **-33**  | Invalid Character               | Message contains invalid characters             |
 | **-34**  | SMS Wallet Not Enough Credit    | Insufficient SMS wallet credit                  |
+| **-35**  | Campaign Exists                     | The campaign already exists.                         |
+| **-36**  | Approver Not Found                  | The approver was not found.                          |
+| **-37**  | Due Date Less Than Current Date     | The due date is earlier than the current date.       |
+| **-38**  | Invalid Message Request ID          | The message request ID is invalid.                   |
+| **-39**  | Message Request Not Waiting For Approve | The message request is not pending approval.   |
+| **-40**  | Expire Date Less Than Due Date      | The expiration date is earlier than the due date.    |
+| **-41**  | Limited In Schedule                 | Scheduling limit exceeded.                           |
+| **-42**  | Too Many Requests                   | Too many requests sent in a short period.            |
+| **-43**  | Cache Server Error                  | An error occurred in the cache server.               |
 
 ---
 

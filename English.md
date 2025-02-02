@@ -186,7 +186,7 @@ To send a single SMS using the GET method, you can send requests to the followin
 
 **Endpoint:**
 ```http
-GET https://baseAddress/api/{apiversion}/message/send
+GET https://api.aradvas.ir/api/{apiversion}/message/send
 ```
 
 **Required Parameters:**
@@ -200,7 +200,7 @@ GET https://baseAddress/api/{apiversion}/message/send
 
 **Sample Request:**
 ```http
-https://baseAddress/api/message/send?SourceAddress=989000xxxx&DestinationAddress=98912xxxxxxx&MessageText=test&port=5000&referenceNumberType=16bit
+https://api.aradvas.ir/api/message/send?SourceAddress=989000xxxx&DestinationAddress=98912xxxxxxx&MessageText=test&port=5000&referenceNumberType=16bit
 ```
 
 **Sample Response:**
@@ -328,7 +328,7 @@ To retrieve user information including credit, dedicated numbers, and sending li
 
 **Endpoint:**
 ```http
-GET https://baseAddress/api/user/userinfo
+GET https://api.aradvas.ir/api/user/userinfo
 ```
 
 **Sample Response:**
@@ -358,7 +358,7 @@ To use pattern-based messaging, you must first define and approve a **Pattern** 
 
 **Endpoint:**
 ```http
-POST https://baseAddress/api/PatternMessage/send
+POST https://api.aradvas.ir/api/PatternMessage/send
 ```
 
 **Required Parameters:**
@@ -394,14 +394,14 @@ POST https://baseAddress/api/PatternMessage/send
 ### IP Check
 To check the user's IP, use the following method:
 ```http
-GET https://baseAddress/api/Tools/CheckIp
+GET https://api.aradvas.ir/api/Tools/CheckIp
 ```
 **Response:** Returns the user's IP address.
 
 ### Ping Method
 To check the server's health, use the following method:
 ```http
-GET https://baseAddress/api/Tools/Ping
+GET https://api.aradvas.ir/api/Tools/Ping
 ```
 **Response:** Returns `PONG`.
 ---

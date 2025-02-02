@@ -19,16 +19,16 @@ Welcome to the **Arad SMS API** (**Arad ITC**) documentation. This guide is desi
 ---
 
 ## Introduction
-The **Arad SMS Hub API** offers a wide range of messaging services, allowing developers to send, manage, and track SMS communications efficiently. With robust infrastructure and advanced reporting capabilities, businesses can streamline their messaging workflows and ensure reliable delivery.
+The **Arad SMS API** offers a wide range of messaging services, allowing developers to send, manage, and track SMS communications efficiently. With robust infrastructure and advanced reporting capabilities, businesses can streamline their messaging workflows and ensure reliable delivery.
 
-Developers can access these services by registering with the Arad SMS Hub platform. Once registered, users can authenticate and start integrating the API into their applications.
+Developers can access these services by registering with the Arad SMS platform. Once registered, users can authenticate and start integrating the API into their applications.
 
 For detailed API documentation and live testing, visit our [Swagger Documentation](https://api.aradvas.ir/swagger/index.html).
 
 ---
 
 ## Authentication
-The Arad SMS Hub API supports three methods of authentication:
+The Arad SMS API supports three methods of authentication:
 
 1. **Basic Authentication:**
    - This method encodes the username and password in Base64 and includes it in the `Authorization` header.
@@ -284,7 +284,7 @@ Authorization: Bearer {your access token} | Basic | ApiKey
 
 ## Error Codes
 
-Here are the specific error codes for **Arad SMS Hub API**:
+Here are the specific error codes for **Arad SMS API**:
 
 ### Sending Errors
 | **Code** | **Error**                       | **Description**                                 |
@@ -329,7 +329,7 @@ Here are the specific error codes for **Arad SMS Hub API**:
 
 ## Sample Requests
 
-Here are some example requests to help you get started with the **Arad SMS Hub API**.
+Here are some example requests to help you get started with the **Arad SMS API**.
 
 ### 1. **Send Single SMS**
 ```http
@@ -342,7 +342,7 @@ Body:
   {
     "SourceAddress": "989000xxxx",
     "DestinationAddress": "9891xxxxxxxx",
-    "MessageText": "Hello from Arad SMS Hub!"
+    "MessageText": "Hello from Arad SMS !"
   }
 ]
 ```
@@ -415,4 +415,4 @@ Our support team is available during business hours to assist with any technical
 
 ---
 
-Thank you for using **Arad SMS Hub API**. We look forward to helping you achieve seamless and reliable messaging solutions!
+Thank you for using **Arad SMS API**. We look forward to helping you achieve seamless and reliable messaging solutions!

@@ -8,6 +8,7 @@ Welcome to the **Arad SMS API** (**Arad ITC**) documentation. This guide is desi
 1. [Introduction](#introduction)
 2. [Authentication](#authentication)
 3. [API Endpoints](#api-endpoints)
+    - [API Access and Scopes](#api-access-and-scopes)
     - [Sending SMS](#sending-sms)
     - [Bulk and P2P Messaging](#bulk-and-p2p-messaging)
     - [Send SMS via GET](#send-sms-via-get)
@@ -84,6 +85,45 @@ To enable API access, ensure your IP address is registered with Arad. Contact su
 ---
 
 ## API Endpoints
+
+## API Access and Scopes
+In the Arad SMS API, some endpoints require specific access levels defined by **Scopes**.
+
+### **Scope: ApiAccess**
+This scope is used for sending messages and retrieving general delivery reports.
+
+**Endpoints:**
+- `/api/message/send`
+- `/api/message/GetDLR`
+- `/api/message/GetDLRByPartId`
+- `/api/message/GetMO`
+- `/api/message/GetMOByDate`
+
+### **Scope: ApiPatternAccess**
+This scope is used for sending pattern-based messages.
+
+**Endpoints:**
+- `/api/patternMessage/send`
+- `/api/patternMessage/sendMultiple`
+
+### **Scope: BulkApiAccess**
+This scope is used for bulk messaging and high-volume message processing.
+
+**Endpoints:**
+- `/api/message/bulk`
+- `/api/message/P2PBulk`
+- `/api/message/GetDLR`
+- `/api/message/GetDLRByPartId`
+- `/api/message/GetMO`
+- `/api/message/GetMOByDate`
+
+### **Scope: WhiteListAccess**
+This scope is used for sending messages to whitelisted numbers.
+
+**Endpoints:**
+- `/api/message/SendToWhiteList`
+
+---
 
 ### Sending SMS
 Send single or multiple SMS messages using the following endpoint:

@@ -314,7 +314,7 @@ Retrieve the status of sent messages using delivery reports.
 
 **Endpoint:**
 ```http
-GET https://api.aradvas.ir/api/{apiversion}/message/dlr
+POST https://api.aradvas.ir/api/{apiversion}/message/GetDLR
 ```
 
 **Headers:**
@@ -322,34 +322,44 @@ GET https://api.aradvas.ir/api/{apiversion}/message/dlr
 Authorization: Bearer {your access token} | Basic | ApiKey
 ```
 
-**Optional Query Parameters:**
-| Parameter          | Type    | Description                                    |
-|--------------------|---------|------------------------------------------------|
-| `messageId`        | string  | Unique ID of the sent message                  |
-| `sourceAddress`    | string  | Sender's number                                |
-| `destinationAddress`| string | Recipient's number                             |
-| `status`           | string  | Filter by delivery status (delivered, failed)  |
-| `startDateTime`    | string  | Filter reports from this date                  |
-| `endDateTime`      | string  | Filter reports up to this date                 |
+**Sample request:**
+```json
+["624ed1bbcd0efb1ef148e0a0"]
+```
 
-**Sample Response (With Delivery Reports):**
+**Sample Response:**
 ```json
 {
-  "message": "Successfully done.",
-  "succeeded": true,
-  "data": [
-    {
-      "messageId": "624ed1bbcd0efb1ef148e0a0",
-      "status": "delivered",
-      "deliveryDateTime": "2022-04-04T12:00:00.000Z"
-    },
-    {
-      "messageId": "624ed1bbcd0efb1ef148e0a1",
-      "status": "failed",
-      "deliveryDateTime": "2022-04-04T12:05:00.000Z"
-    }
-  ],
-  "resultCode": 100
+    "message": "Successfully done.",
+    "succeeded": true,
+    "data": [
+        {
+            "id": "682c2f69c74230842aa139cb",
+            "partStatus": [
+                {
+                    "item1": 1,
+                    "item2": 1,
+                    "item3": "2025-05-20T07:29:46.075Z"
+                },
+                {
+                    "item1": 2,
+                    "item2": 9,
+                    "item3": "2025-05-20T07:29:46.481Z"
+                },
+                {
+                    "item1": 3,
+                    "item2": 34,
+                    "item3": "2025-05-20T07:29:45.864Z"
+                }
+            ],
+            "deliveryStatus": 34,
+            "deliveryDate": "2025-05-20T07:29:46.481Z",
+            "createDate": null,
+            "sentDate": null,
+            "udh": null
+        }
+    ],
+    "resultCode": 100
 }
 ```
 

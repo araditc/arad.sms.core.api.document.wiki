@@ -105,6 +105,10 @@ This scope is used for sending pattern-based messages.
 **Endpoints:**
 - `/api/patternMessage/send`
 - `/api/patternMessage/sendMultiple`
+- `/api/message/GetDLR`
+- `/api/message/GetDLRByPartId`
+- `/api/message/GetMO`
+- `/api/message/GetMOByDate`
 
 ### **Scope: BulkApiAccess**
 This scope is used for bulk messaging and high-volume message processing.
@@ -122,6 +126,10 @@ This scope is used for sending messages to whitelisted numbers.
 
 **Endpoints:**
 - `/api/message/SendToWhiteList`
+- `/api/message/GetDLR`
+- `/api/message/GetDLRByPartId`
+- `/api/message/GetMO`
+- `/api/message/GetMOByDate`
 
 ---
 

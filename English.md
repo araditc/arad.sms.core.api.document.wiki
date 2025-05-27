@@ -167,8 +167,7 @@ Content-Type: application/json
   {
     "SourceAddress": "989000xxxx",
     "DestinationAddress": "9891xxxxxxxx",
-    "MessageText": "Test message",
-    "TargetUDH": ["port:5000", "referenceNumberType:16bit"]
+    "MessageText": "Test message"
   }
 ]
 ```

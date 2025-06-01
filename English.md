@@ -215,6 +215,32 @@ Content-Type: application/json
 }
 ```
 
+```http
+POST https://api.aradvas.ir/api/{apiversion}/message/p2pbulk
+```
+
+### Sample P2P Bulk Request
+
+```json
+[
+  {
+    "SourceAddress": "989000xxxx",
+    "DestinationAddress": "9891xxxxxxxx",
+    "MessageText": "Test message 1"
+  },  
+  {
+    "SourceAddress": "989000xxxx",
+    "DestinationAddress": "9892xxxxxxxx",
+    "MessageText": "Test message 2"
+  },
+  {
+    "SourceAddress": "989000xxxx",
+    "DestinationAddress": "9893xxxxxxxx",
+    "MessageText": "Test message 3"
+  }
+]
+```
+
 **Sample Response:**
 ```json
 {

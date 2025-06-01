@@ -185,7 +185,7 @@ Content-Type: application/json
 ### Bulk and P2P Messaging
 Send bulk messages to multiple recipients with a single request.
 
-**Endpoint:**
+**Bulk Endpoint:**
 ```http
 POST https://api.aradvas.ir/api/{apiversion}/message/bulk
 ```
@@ -210,11 +210,25 @@ Content-Type: application/json
 {
   "SourceAddress": "989000xxxx",
   "MessageText": "Test bulk message",
-  "DestinationAddress": ["9891xxxxxxxx", "9891yyyyyyyy"],
-  "TargetUDH": ["port:5000", "referenceNumberType:16bit"]
+  "DestinationAddress": ["9891xxxxxxxx", "9891yyyyyyyy"]
 }
 ```
 
+**Sample Response:**
+```json
+{
+  "message": "Successfully done.",
+  "succeeded": true,
+  "data": [
+    "624ed1bbcd0efb1ef148e0a0",
+    "624ed1bbcd0efb1ef148e0a1"
+  ],
+  "resultCode": 100
+}
+```
+
+
+**P2P Bulk Endpoint:**
 ```http
 POST https://api.aradvas.ir/api/{apiversion}/message/p2pbulk
 ```
@@ -248,7 +262,8 @@ POST https://api.aradvas.ir/api/{apiversion}/message/p2pbulk
   "succeeded": true,
   "data": [
     "624ed1bbcd0efb1ef148e0a0",
-    "624ed1bbcd0efb1ef148e0a1"
+    "624ed1bbcd0efb1ef148e0a1",
+    "624ed1bbcd0efb1ef148e0a2"
   ],
   "resultCode": 100
 }

@@ -145,6 +145,7 @@ POST https://api.aradvas.ir/api/{apiversion}/message/send
 ```http
 Authorization: Bearer {your access token} | Basic | ApiKey
 Content-Type: application/json
+Scope: ApiAccess
 ```
 
 **Body Parameters:**
@@ -194,6 +195,7 @@ POST https://api.aradvas.ir/api/{apiversion}/message/bulk
 ```http
 Authorization: Bearer {your access token} | Basic | ApiKey
 Content-Type: application/json
+Scope: BulkApiAccess
 ```
 
 **Body Parameters:**
@@ -231,6 +233,13 @@ Content-Type: application/json
 **P2P Bulk Endpoint:**
 ```http
 POST https://api.aradvas.ir/api/{apiversion}/message/p2pbulk
+```
+
+**Headers:**
+```http
+Authorization: Bearer {your access token} | Basic | ApiKey
+Content-Type: application/json
+Scope: BulkApiAccess
 ```
 
 ### Sample P2P Bulk Request
@@ -277,6 +286,13 @@ To send a single SMS using the GET method, you can send requests to the followin
 GET https://api.aradvas.ir/api/{apiversion}/message/send
 ```
 
+**Headers:**
+```http
+Authorization: Bearer {your access token} | Basic | ApiKey
+Content-Type: application/json
+Scope: ApiAccess
+```
+
 **Required Parameters:**
 | Parameter             | Type    | Description                                         |
 |-----------------------|---------|-----------------------------------------------------|
@@ -311,6 +327,7 @@ Retrieve incoming messages (MO - Mobile Originated) from your account.
 **Endpoint:**
 ```http
 GET https://api.aradvas.ir/api/{apiversion}/message/getmo
+Scope: ApiAccess
 ```
 
 **Headers:**
@@ -368,6 +385,8 @@ POST https://api.aradvas.ir/api/{apiversion}/message/GetDLR
 **Headers:**
 ```http
 Authorization: Bearer {your access token} | Basic | ApiKey
+Content-Type: application/json
+Scope: ApiAccess
 ```
 
 **Sample request:**

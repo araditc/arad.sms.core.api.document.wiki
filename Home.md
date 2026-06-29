@@ -1,38 +1,32 @@
-# Arad SMS API Documentation
+# Arad SMS Core API Documentation
 
-Welcome to the **Arad SMS API** (Arad ITC) documentation repository. Our platform is one of the most powerful SMS solutions in Iran, processing over **300 million messages daily**, which accounts for **60% of the entire country's SMS traffic**. Arad SMS Hub is trusted by major corporations and institutions such as **Asiatech**, **ArianTel**, **Jiring**, and leading banks like **Bank Mellat**, **Bank Sepah**, **Bank Melli**, **Bank Saderat** and etc.
+Welcome to the Arad SMS Core API wiki.
 
-# Arad Unified Messaging Platform (AUMG)
+This wiki contains the public integration documentation for the current Arad SMS Core API. The content has been refreshed from the legacy Arad SMS Hub API and Monitoring API documents and aligned with the current `V4.0_Codex` API service.
 
-**Arad Unified Messaging Platform (AUMG)** is the enterprise-grade SMS infrastructure developed by [Arad Rayaneh Lian Co. (Arad ITC)](https://arad-itc.com), a leading telecom and messaging technology provider in Iran.
+## Languages
 
-AUMG powers the messaging backend for major banks, operators, and fintechs across the country. It supports features such as transactional and OTP messages, pattern-based delivery, analytics, real-time content analysis, and integration with advanced routing and firewall systems.
+- [English Documentation](English)
+- [مستندات فارسی](پارسی)
 
+## Covered Topics
 
-This documentation will guide you through integrating, authenticating, and using various features of our API, including:
+- Authentication by Bearer token, Basic authentication, and API key.
+- SMS send APIs for single, bulk, P2P bulk, whitelist, and pattern-based messages.
+- Delivery report and incoming message pull APIs.
+- LiveData and monitoring endpoints.
+- User, IP-check, Webengage, OTP, KYC, Smart SMS, phonebook, schedule, report, and support-ticket endpoint groups.
 
-- Sending individual and bulk SMS, including P2P messages.
-- Managing delivery reports and incoming messages (MO).
-- Sending messages via **GET requests** for quick integration.
-- Personalizing messages with **advanced templates** and dynamic parameters.
-- Scheduling messages using the **Schedule** feature.
-- Retrieving detailed **user information** like credits and sender IDs.
-- Using **utility methods** such as IP checks and server health monitoring (Ping).
-- Accessing comprehensive reports for analysis and performance tracking.
+## Useful Links
 
-For detailed instructions, please refer to the appropriate language version:
+- Swagger UI: `https://{baseAddress}/swagger/index.html`
+- Token endpoint: `POST https://{baseAddress}/connect/token`
+- Latest message API version: `v4.0`
 
-- [**English Documentation**](https://github.com/araditc/arad.sms.core.api.document/wiki/English)
-- [**مستندات پارسی**](https://github.com/araditc/arad.sms.core.api.document/wiki/%D9%BE%D8%A7%D8%B1%D8%B3%DB%8C)
+## Support
 
----
+Arad ITC
 
-**Official Swagger Documentation**:  
-🔗 [https://api.aradvas.ir/swagger/index.html](https://api.aradvas.ir/swagger/index.html)
-
-**Company Website**:  
-🔗 [https://arad-itc.com](https://arad-itc.com)  
-🔗 [https://aradvas.ir](https://aradvas.ir)
-
-Thank you for choosing **Arad SMS API**. We are committed to providing reliable and efficient SMS solutions for your business needs.
-
+- Web: <https://www.arad-itc.com>
+- Email: info@arad-itc.org
+- Phone: +98 31 91083200, +98 31 91083100

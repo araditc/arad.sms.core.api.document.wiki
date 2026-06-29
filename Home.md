@@ -1,8 +1,12 @@
 # Arad SMS Core API Documentation
 
-Welcome to the Arad SMS Core API wiki.
+Welcome to the **Arad SMS API** documentation wiki.
 
-This wiki contains the public integration documentation for the current Arad SMS Core API. The content has been refreshed from the legacy Arad SMS Hub API and Monitoring API documents and aligned with the current `V4.0_Codex` API service.
+Arad ITC's messaging platform is one of Iran's high-volume SMS infrastructures, processing more than **300 million messages daily** and handling a major share of the country's SMS traffic. The platform is trusted by telecom providers, fintechs, enterprises, and major banks including **Asiatech**, **ArianTel**, **Jiring**, **Bank Mellat**, **Bank Sepah**, **Bank Melli**, **Bank Saderat**, and other large organizations.
+
+**Arad Unified Messaging Platform (AUMG)** is the enterprise-grade messaging infrastructure developed by [Arad Rayaneh Lian Co. (Arad ITC)](https://arad-itc.com). It supports transactional messaging, OTP, pattern-based delivery, reporting, real-time monitoring, advanced routing, firewall controls, and integrations for large-scale banking and telecom workloads.
+
+This wiki contains the public integration documentation for the Arad SMS Core API. The content has been refreshed from the legacy Arad SMS Hub API and Monitoring API documents and aligned with the latest API service version.
 
 ## Languages
 
